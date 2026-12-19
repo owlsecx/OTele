@@ -4,7 +4,7 @@
   "serialNumber": "urn:uuid:6afbb475-a292-4761-911d-e14660c38177",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-19T14:37:29Z",
+    "timestamp": "2026-12-19T15:19:39Z",
     "tools": [
       {
         "vendor": "Owlsec LLC",
@@ -38,7 +38,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "52d9281eebb734b2eb98293e5a0e9da36f0dd5777905c458aec756edc457b04b"
+          "content": "ec251a74decc6e7d55faa81a14158d0e07731c179d4306d6cca60c11ef16613f"
         }
       ],
       "properties": [
@@ -47,16 +47,16 @@
           "value": "PyInstaller"
         },
         {
-          "name": "owlsec:binary-size",
-          "value": "186263048"
-        },
-        {
           "name": "owlsec:source-available",
           "value": "false"
         },
         {
+          "name": "owlsec:binary-size",
+          "value": "50937088"
+        },
+        {
           "name": "owlsec:release",
-          "value": "v1.0.1"
+          "value": "v1.0.2"
         }
       ]
     }
@@ -64,21 +64,8 @@
   "components": [
     {
       "type": "library",
-      "name": "bcrypt",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "scope": "required",
-      "version": "4.2.0",
-      "purl": "pkg:pypi/bcrypt@4.2.0"
-    },
-    {
-      "type": "library",
       "name": "certifi",
+      "version": "2026.11.20",
       "licenses": [
         {
           "license": {
@@ -87,26 +74,12 @@
         }
       ],
       "scope": "required",
-      "version": "2025.1.31",
-      "purl": "pkg:pypi/certifi@2025.1.31"
-    },
-    {
-      "type": "library",
-      "name": "chardet",
-      "licenses": [
-        {
-          "license": {
-            "id": "LGPL-2.1-only"
-          }
-        }
-      ],
-      "scope": "required",
-      "version": "5.2.0",
-      "purl": "pkg:pypi/chardet@5.2.0"
+      "purl": "pkg:pypi/certifi@2026.11.20"
     },
     {
       "type": "library",
       "name": "charset-normalizer",
+      "version": "3.5.3",
       "licenses": [
         {
           "license": {
@@ -115,26 +88,12 @@
         }
       ],
       "scope": "required",
-      "version": "3.4.2",
-      "purl": "pkg:pypi/charset-normalizer@3.4.2"
-    },
-    {
-      "type": "library",
-      "name": "cryptography",
-      "licenses": [
-        {
-          "license": {
-            "name": "Apache-2.0 OR BSD-3-Clause"
-          }
-        }
-      ],
-      "scope": "required",
-      "version": "43.0.0",
-      "purl": "pkg:pypi/cryptography@43.0.0"
+      "purl": "pkg:pypi/charset-normalizer@3.5.3"
     },
     {
       "type": "library",
       "name": "idna",
+      "version": "3.22",
       "licenses": [
         {
           "license": {
@@ -143,12 +102,12 @@
         }
       ],
       "scope": "required",
-      "version": "3.10",
-      "purl": "pkg:pypi/idna@3.10"
+      "purl": "pkg:pypi/idna@3.22"
     },
     {
       "type": "library",
       "name": "numpy",
+      "version": "2.4.6",
       "licenses": [
         {
           "license": {
@@ -157,26 +116,24 @@
         }
       ],
       "scope": "required",
-      "version": "2.2.4",
-      "purl": "pkg:pypi/numpy@2.2.4"
+      "purl": "pkg:pypi/numpy@2.4.6"
     },
     {
       "type": "library",
-      "name": "opencv-python (Debian python3-opencv)",
+      "name": "packaging",
+      "version": "26.4",
       "licenses": [
         {
-          "license": {
-            "id": "Apache-2.0"
-          }
+          "expression": "Apache-2.0 OR BSD-2-Clause"
         }
       ],
       "scope": "required",
-      "version": "4.10.0",
-      "purl": "pkg:pypi/opencv-python@4.10.0"
+      "purl": "pkg:pypi/packaging@26.4"
     },
     {
       "type": "library",
       "name": "requests",
+      "version": "2.34.2",
       "licenses": [
         {
           "license": {
@@ -185,26 +142,12 @@
         }
       ],
       "scope": "required",
-      "version": "2.32.3",
-      "purl": "pkg:pypi/requests@2.32.3"
+      "purl": "pkg:pypi/requests@2.34.2"
     },
     {
       "type": "library",
-      "name": "typing_extensions",
-      "licenses": [
-        {
-          "license": {
-            "id": "PSF-2.0"
-          }
-        }
-      ],
-      "scope": "required",
-      "version": "4.13.2",
-      "purl": "pkg:pypi/typing-extensions@4.13.2"
-    },
-    {
-      "type": "library",
-      "name": "urllib3",
+      "name": "setuptools",
+      "version": "79.0.1",
       "licenses": [
         {
           "license": {
@@ -213,1412 +156,214 @@
         }
       ],
       "scope": "required",
-      "version": "2.3.0",
-      "purl": "pkg:pypi/urllib3@2.3.0"
+      "purl": "pkg:pypi/setuptools@79.0.1"
     },
     {
       "type": "library",
-      "name": "_asyncio.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_bcrypt.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_bounded_integers.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_bz2.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_cffi_backend.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_cn.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_hk.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_iso2022.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_jp.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_kr.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_codecs_tw.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_common.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_contextvars.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_ctypes.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_decimal.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_generator.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_hashlib.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_lzma.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_mt19937.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_multiarray_tests.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_multiarray_umath.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_multibytecodec.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_multiprocessing.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_pcg64.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_philox.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_pocketfft_umath.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_posixshmem.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_queue.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_rust.abi3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_sfc64.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_ssl.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_tkinter.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "_umath_linalg.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "bit_generator.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "cv2.cpython-313-x86_64-linux-gnu.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "legacy.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_base.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_debugging_internal.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_decode_rust_punycode.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_demangle_internal.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_demangle_rust.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_graphcycles_internal.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_kernel_timeout_internal.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_malloc_internal.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_raw_logging_internal.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_spinlock_wait.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_stacktrace.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_string_view.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_strings.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_strings_internal.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_symbolize.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_synchronization.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_throw_delegate.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_time.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_time_zone.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libabsl_utf8_for_code_point.so.20240722",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libacl.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libaec.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libaom.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libarchive.so.13",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libarmadillo.so.14",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libarpack.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libassuan.so.9",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libatomic.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libavcodec.so.61",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libavformat.so.61",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libavif.so.16",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libavutil.so.59",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libblas.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libblkid.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libblosc.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libbluray.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libbrotlicommon.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libbrotlidec.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libbrotlienc.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libbsd.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libbz2.so.1.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcairo-gobject.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcairo.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcap.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcfitsio.so.10",
-      "scope": "required",
+      "name": "urllib3",
+      "version": "2.8.1",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "MIT"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcharls.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libchromaprint.so.1",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "purl": "pkg:pypi/urllib3@2.8.1"
     },
     {
       "type": "library",
-      "name": "libcjson.so.1",
-      "scope": "required",
+      "name": "OpenSSL",
+      "version": "3.5.9",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "Apache-2.0"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcodec2.so.1.2",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libcom_err.so.2",
-      "scope": "required",
+      "name": "libedit",
+      "version": "3.1",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcrypto.so.3",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libcurl-gnutls.so.4",
-      "scope": "required",
+      "name": "ncurses",
+      "version": "6.5.20240427",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "MIT"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libcurl.so.4",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libdatrie.so.1",
-      "scope": "required",
+      "name": "SQLite",
+      "version": "3.53.1",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "blessing"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libdav1d.so.7",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libdc1394.so.25",
-      "scope": "required",
+      "name": "zlib",
+      "version": "1.3.2",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "Zlib"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libdeflate.so.0",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libdfalt.so.0",
-      "scope": "required",
+      "name": "Expat",
+      "version": "2.9.0",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "MIT"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libdouble-conversion.so.3",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libdvdnav.so.4",
-      "scope": "required",
+      "name": "bzip2",
+      "version": "1.0.8",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "bzip2-1.0.6"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libdvdread.so.8",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libexif.so.12",
-      "scope": "required",
+      "name": "XZ Utils (liblzma)",
+      "version": "5.8.4",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "0BSD"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libexpat.so.1",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libffi.so.8",
-      "scope": "required",
+      "name": "libffi",
+      "version": "3.4",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "MIT"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libfontconfig.so.1",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Statically linked inside bundled CPython 3.11.17 (python-build-standalone)"
     },
     {
       "type": "library",
-      "name": "libfreetype.so.6",
-      "scope": "required",
+      "name": "OpenCV",
+      "version": "4.10.0",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "Apache-2.0"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libfreexl.so.1",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Headless OpenCV 4.10.0 compiled statically from source (core, imgproc, imgcodecs, videoio with V4L2, bundled zlib/libpng/libjpeg; no FFmpeg or GPL codecs)"
     },
     {
       "type": "library",
-      "name": "libfribidi.so.0",
-      "scope": "required",
+      "name": "Tcl/Tk",
+      "version": "9.0",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "TCL"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libfyba.so.0",
       "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Tcl/Tk 9.0 GUI runtime bundled with CPython 3.11.17"
     },
     {
       "type": "library",
-      "name": "libfygm.so.0",
+      "name": "charset_normalizer/cd.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "MIT"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "charset-normalizer compiled extension"
     },
     {
       "type": "library",
-      "name": "libfyut.so.0",
+      "name": "charset_normalizer/md.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "MIT"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "charset-normalizer compiled extension"
     },
     {
       "type": "library",
-      "name": "libgav1.so.1",
+      "name": "cv2.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "Apache-2.0"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "OpenCV 4.10.0 headless Python extension (core, imgproc, imgcodecs, videoio with V4L2, static zlib/libpng/libjpeg; no FFmpeg/GPL)"
     },
     {
       "type": "library",
@@ -1626,2612 +371,23 @@
       "scope": "required",
       "licenses": [
         {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdal.so.36",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdcmCommon.so.3.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdcmDICT.so.3.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdcmDSED.so.3.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdcmIOD.so.3.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdcmjpeg12.so.3.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdcmjpeg16.so.3.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdcmjpeg8.so.3.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdcmMSFF.so.3.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgdk_pixbuf-2.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgeos.so.3.13.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgeos_c.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgeotiff.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgfortran.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgif.so.7",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgio-2.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libGLEW.so.2.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libglib-2.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgme.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgmodule-2.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgmp.so.10",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgnutls.so.30",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgobject-2.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgomp.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgpg-error.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgpgme.so.11",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgpgmepp.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgphoto2.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgphoto2_port.so.12",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgraphite2.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgsm.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgssapi_krb5.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgstapp-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgstaudio-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgstbase-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgstpbutils-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgstreamer-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgstriff-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgsttag-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libgstvideo-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libharfbuzz.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libhdf5_serial.so.310",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libhdf5_serial_hl.so.310",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libheif.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libhogweed.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libhwy.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libicudata.so.76",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libicui18n.so.76",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libicuuc.so.76",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libidn2.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libIex-3_1.so.30",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libIlmThread-3_1.so.30",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libImath-3_1.so.29",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libjbig.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libjpeg.so.62",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libjson-c.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libjsoncpp.so.26",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libjxl.so.0.11",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libjxl_cms.so.0.11",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libjxl_threads.so.0.11",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libk5crypto.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libkeyutils.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libkmlbase.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libkmldom.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libkmlengine.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libkrb5.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libkrb5support.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "liblapack.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "liblber.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "liblcms2.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libldap.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libleptonica.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libLerc.so.4",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libltdl.so.7",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "liblz4.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "liblzma.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libmariadb.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libmbedcrypto.so.16",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libmd.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libmd4c.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libmfhdfalt.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libminizip.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libmount.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libmp3lame.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libmpg123.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnetcdf.so.22",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnettle.so.8",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnghttp2.so.14",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnghttp3.so.9",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libngtcp2.so.16",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libngtcp2_crypto_gnutls.so.8",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnorm.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnspr4.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnss3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnssutil3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libnuma.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libodbc.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libodbcinst.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libogdi.so.4.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libogg.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libOpenCL.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_alphamat.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_aruco.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_bgsegm.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_bioinspired.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_calib3d.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_ccalib.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_core.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_dnn.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_dnn_superres.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_face.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_features2d.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_flann.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_freetype.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_fuzzy.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_hdf.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_hfs.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_highgui.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_img_hash.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_imgcodecs.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_imgproc.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_intensity_transform.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_line_descriptor.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_mcc.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_ml.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_objdetect.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_optflow.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_phase_unwrapping.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_photo.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_plot.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_quality.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_rapid.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_reg.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_rgbd.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_saliency.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_shape.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_signal.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_stereo.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_stitching.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_structured_light.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_surface_matching.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_text.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_tracking.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_video.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_videoio.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_viz.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_wechat_qrcode.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_ximgproc.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopencv_xphoto.so.410",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libOpenEXR-3_1.so.30",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libOpenEXRCore-3_1.so.30",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopenjp2.so.7",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopenmpt.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libopus.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "liborc-0.4.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libp11-kit.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpango-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpangocairo-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpangoft2-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpcre2-16.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpcre2-8.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpgm-5.3.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpixman-1.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libplc4.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libplds4.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpng16.so.16",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpoppler.so.147",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpq.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libproj.so.25",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libprotobuf.so.32",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpsl.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libpython3.13.so.1.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libqhull_r.so.8.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libQt5Core.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libQt5Gui.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libQt5OpenGL.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libQt5Test.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libQt5Widgets.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "librabbitmq.so.4",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "librav1e.so.0.7",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libraw1394.so.11",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "librist.so.4",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "librsvg-2.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "librtmp.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "librttopo.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsasl2.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libselinux.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsharpyuv.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libshine.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsmime3.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsnappy.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsodium.so.23",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsoxr.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libspatialite.so.8",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libspeex.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsqlite3.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsrt-gnutls.so.1.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libssh.so.4",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libssh2.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
+          "expression": "GPL-3.0-or-later WITH GCC-exception-3.1"
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "GCC 12 runtime library from Debian 12 (bookworm, glibc 2.36)"
     },
     {
       "type": "library",
-      "name": "libssl.so.3",
+      "name": "libpython3.11.so.1.0",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "PSF-2.0"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "CPython 3.11.17 interpreter (python-build-standalone) with statically linked OpenSSL 3.5.9, libedit, ncurses, SQLite, zlib, Expat, bzip2, liblzma, and libffi"
     },
     {
       "type": "library",
@@ -4239,1260 +395,36 @@
       "scope": "required",
       "licenses": [
         {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libSvtAv1Enc.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libswresample.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libswscale.so.8",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libsz.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtasn1.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtbb.so.12",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtcl8.6.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtesseract.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libthai.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtheoradec.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtheoraenc.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtiff.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtirpc.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtk8.6.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libtwolame.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libudev.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libudfread.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libunistring.so.5",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "liburiparser.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libusb-1.0.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libuuid.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libva-drm.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libva-x11.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libva.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvdpau.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvorbis.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvorbisenc.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvorbisfile.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvpl.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvpx.so.9",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonColor-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonComputationalGeometry-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonCore-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonDataModel-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonExecutionModel-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonMath-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonMisc-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonSystem-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkCommonTransforms-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkDICOMParser-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkDomainsChemistry-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersCore-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersGeneral-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersGeometry-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersHybrid-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersHyperTree-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersModeling-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersSources-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersTexture-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkFiltersVerdict-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkfmt-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkImagingCore-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkImagingSources-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkInteractionStyle-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkIOCore-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkIOExport-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkIOGeometry-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkIOImage-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkIOPLY-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkIOXML-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkIOXMLParser-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkkissfft-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkloguru-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkmetaio-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkpugixml-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingContext2D-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingCore-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingFreeType-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingHyperTreeGrid-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingLOD-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingOpenGL2-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingSceneGraph-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingUI-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkRenderingVtkJS-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtksys-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libvtkverdict-9.3.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libwebp.so.7",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libwebpmux.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libX11-xcb.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libX11.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libx264.so.164",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libx265.so.215",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libXau.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libxcb-render.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libxcb-shm.so.0",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libXdmcp.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libxerces-c-3.2.so",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libXext.so.6",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libXfixes.so.3",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libXft.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libxml2.so.2",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libXrender.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libXss.so.1",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
-        }
-      ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
-    },
-    {
-      "type": "library",
-      "name": "libxvidcore.so.4",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "name": "See the corresponding Debian source package"
-          }
+          "expression": "GPL-3.0-or-later WITH GCC-exception-3.1"
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "GCC 12 runtime library from Debian 12 (bookworm, glibc 2.36)"
     },
     {
       "type": "library",
-      "name": "libxxhash.so.0",
+      "name": "libtcl9.0.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "TCL"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Tcl/Tk 9.0 library bundled with CPython 3.11.17"
     },
     {
       "type": "library",
-      "name": "libyuv.so.0",
+      "name": "libtcl9tk9.0.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "TCL"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "Tcl/Tk 9.0 library bundled with CPython 3.11.17"
     },
     {
       "type": "library",
@@ -5501,120 +433,224 @@
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "Zlib"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "zlib compression library from Debian 12 (bookworm, glibc 2.36)"
     },
     {
       "type": "library",
-      "name": "libzmq.so.5",
+      "name": "numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
     },
     {
       "type": "library",
-      "name": "libzstd.so.1",
+      "name": "numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
     },
     {
       "type": "library",
-      "name": "libzvbi.so.0",
+      "name": "numpy.libs/libscipy_openblas64_-32a4b2a6.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
     },
     {
       "type": "library",
-      "name": "md.cpython-313-x86_64-linux-gnu.so",
+      "name": "numpy/_core/_multiarray_tests.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
     },
     {
       "type": "library",
-      "name": "mmap.cpython-313-x86_64-linux-gnu.so",
+      "name": "numpy/_core/_multiarray_umath.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
     },
     {
       "type": "library",
-      "name": "mtrand.cpython-313-x86_64-linux-gnu.so",
+      "name": "numpy/fft/_pocketfft_umath.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
     },
     {
       "type": "library",
-      "name": "resource.cpython-313-x86_64-linux-gnu.so",
+      "name": "numpy/linalg/_umath_linalg.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
     },
     {
       "type": "library",
-      "name": "termios.cpython-313-x86_64-linux-gnu.so",
+      "name": "numpy/random/_bounded_integers.cpython-311-x86_64-linux-gnu.so",
       "scope": "required",
       "licenses": [
         {
           "license": {
-            "name": "See the corresponding Debian source package"
+            "id": "BSD-3-Clause"
           }
         }
       ],
-      "description": "Shared library from Debian, bundled by PyInstaller"
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
     },
     {
-      "type": "platform",
-      "name": "CPython",
-      "version": "3.13",
+      "type": "library",
+      "name": "numpy/random/_common.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
+    },
+    {
+      "type": "library",
+      "name": "numpy/random/_generator.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
+    },
+    {
+      "type": "library",
+      "name": "numpy/random/_mt19937.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
+    },
+    {
+      "type": "library",
+      "name": "numpy/random/_pcg64.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
+    },
+    {
+      "type": "library",
+      "name": "numpy/random/_philox.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
+    },
+    {
+      "type": "library",
+      "name": "numpy/random/_sfc64.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
+    },
+    {
+      "type": "library",
+      "name": "numpy/random/bit_generator.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
+    },
+    {
+      "type": "library",
+      "name": "numpy/random/mtrand.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "description": "NumPy extension or bundled OpenBLAS / GCC runtime library"
+    },
+    {
+      "type": "library",
+      "name": "python3.11/lib-dynload/_tkinter.cpython-311-x86_64-linux-gnu.so",
+      "scope": "required",
       "licenses": [
         {
           "license": {
@@ -5622,7 +658,20 @@
           }
         }
       ],
-      "description": "Python interpreter bundled by PyInstaller"
+      "description": "CPython _tkinter standard library extension"
+    },
+    {
+      "type": "platform",
+      "name": "CPython",
+      "version": "3.11.17",
+      "licenses": [
+        {
+          "license": {
+            "id": "PSF-2.0"
+          }
+        }
+      ],
+      "description": "Python 3.11.17 interpreter (python-build-standalone) bundled by PyInstaller"
     }
   ]
 }
