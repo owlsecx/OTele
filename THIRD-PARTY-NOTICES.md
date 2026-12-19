@@ -26,6 +26,10 @@ named here.
 | OpenCV (Debian python3-opencv) | 4.10.0+dfsg-5 | Apache-2.0 |
 | requests | 2.32.3 | Apache-2.0 |
 | urllib3 | 2.3.0 | MIT |
+| bcrypt (Debian python3-bcrypt) | 4.2.0 | Apache-2.0 |
+| chardet (Debian python3-chardet) | 5.2.0 | LGPL-2.1 |
+| cryptography (Debian python3-cryptography) | 43.0.0 | Apache-2.0 OR BSD-3-Clause |
+| typing_extensions | 4.13.2 | PSF-2.0 |
 | CPython | 3.13 | PSF-2.0 |
 | Python standard library | 3.13 | PSF-2.0 |
 
@@ -676,3 +680,264 @@ SOFTWARE.
 ```
 
 </details>
+
+### bcrypt (Debian python3-bcrypt) 4.2.0
+
+- Project: https://github.com/pyca/bcrypt
+- Declared license: Apache-2.0
+
+<details>
+<summary><code>copyright</code></summary>
+
+```text
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: bcrypt
+Upstream-Contact: The Python Cryptographic Authority developers <cryptography-dev@python.org>
+Source: https://github.com/pyca/bcrypt
+Files-Excluded: .github src/_bcrypt/Cargo.lock
+Comment: .github is not useful in Debian.
+ Cargo.lock interferes with the different versions in Debian.
+
+Files: *
+Copyright: 2013-2019 Donald Stufft <donald@stufft.io>
+                     Alex Gaynor <alex.gaynor@gmail.com>
+                     Paul Kehrer <paul.l.kehrer@gmail.com>
+License: Apache-2.0
+
+License: Apache-2.0
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+ .
+     http://www.apache.org/licenses/LICENSE-2.0
+ .
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+ .
+ On Debian-based systems the full text of the Apache version 2.0 license
+ can be found in `/usr/share/common-licenses/Apache-2.0'.
+
+Files: debian/*
+Copyright: 2007 Kevin Coyner <kcoyner@debian.org>
+           2013 Simon Fondrie-Teitler <simonft@riseup.net>
+           2016-2019 Daniel Stender <stender@debian.org>
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or (at
+ your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the full text of the GNU General Public License
+ version 3 can be found in the file `/usr/share/common-licenses/GPL-3'.
+```
+
+</details>
+
+### chardet (Debian python3-chardet) 5.2.0
+
+- Project: https://github.com/chardet/chardet
+- Declared license: LGPL-2.1
+
+<details>
+<summary><code>copyright</code></summary>
+
+```text
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: chardet
+Upstream-Contact: Daniel Blanchard <dan.blanchard@gmail.com>
+Source: https://github.com/chardet/chardet
+Files-Excluded: tests/ascii/howto.diveintomark.org.xml
+ tests/windows-1255-hebrew/hydepark.hevre.co.il.7957.xml
+Comment: The files in the test suite have mostly no detailed copyright
+ information since years. Also some usage conditions might be problematic
+ for some kind of users. The upstream issue tracker did get some entries
+ about that problem.
+ https://github.com/chardet/chardet/issues/231
+ https://github.com/chardet/chardet/issues/271
+ .
+ The test files are collected by the upstream project over time from random
+ places, some files which are clearly not DFSG compatible getting removed
+ from the repackaged tarball for Debian.
+
+Files: *
+Copyright: 1998, 2001, 2005 Netscape Communications Corporation
+ 2003, Mozilla Foundation
+ 2006, 2007, 2008 Mark Pilgrim
+ 2012-2013, Ian Cordasco
+ 2013-2022, Dan Blanchard
+License: LGPL-2.1+
+
+Files: chardet/cli/chardetect.py
+Copyright: 2012, Erik Rose <grinch@grinchcentral.com>
+License: LGPL-2.1+
+
+Files: debian/*
+Copyright: 2006-2011, Piotr Ożarowski <piotr@debian.org>
+ 2014, 2016-2019, Daniele Tricoli <eriol@debian.org>
+ 2022, Carsten Schoenert <c.schoenert@t-online.de>
+License: LGPL-2.1+
+
+Files: tests/*
+Copyright: various people, organizations or companies
+License: non-given-in-english
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License as
+ published by the Free Software Foundation; either version 2.1 of the
+ License, or (at your option) any later version.
+ .
+ See /usr/share/common-licenses/LGPL-2.1 for the full license text.
+
+License: non-given-in-english
+ There are no specific license information available in English except some
+ year data of copyright holders.
+```
+
+</details>
+
+### cryptography (Debian python3-cryptography) 43.0.0
+
+- Project: https://github.com/pyca/cryptography
+- Declared license: Apache-2.0 OR BSD-3-Clause
+
+<details>
+<summary><code>copyright</code></summary>
+
+```text
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: cryptography
+Upstream-Contact: cryptography-dev@python.org
+Source: http://cryptography.io/
+License: Apache
+
+Files: *
+Copyright: 2013-2014 The cryptography developers
+License: Apache
+
+Files: debian/*
+Copyright: 2014 Tristan Seligmann <mithrandi@debian.org>
+License: Expat
+
+License: Apache
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+ .
+    http://www.apache.org/licenses/LICENSE-2.0
+ .
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+ implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+ .
+ On Debian systems, the full text of the Apache license, Version 2.0
+ can be found in the file
+ `/usr/share/common-licenses/Apache-2.0'.
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+</details>
+
+### typing_extensions 4.13.2
+
+- Project: https://github.com/python/typing_extensions
+- Declared license: PSF-2.0
+
+<details>
+<summary><code>copyright</code></summary>
+
+```text
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: typing-extensions
+Source: https://pypi.python.org/pypi/typing-extensions
+
+Files: *
+Copyright: 2016 Python Software Foundation
+License: PSF
+
+Files: debian/*
+Copyright: 2018 Michael R. Crusoe <michael.crusoe@gmail.com>
+License: PSF
+
+License: PSF
+ 1. This LICENSE AGREEMENT is between the Python Software Foundation
+ ("PSF"), and the Individual or Organization ("Licensee") accessing and
+ otherwise using this software ("Python") in source or binary form and
+ its associated documentation.
+ .
+ 2. Subject to the terms and conditions of this License Agreement, PSF hereby
+ grants Licensee a nonexclusive, royalty-free, world-wide license to reproduce,
+ analyze, test, perform and/or display publicly, prepare derivative works,
+ distribute, and otherwise use Python alone or in any derivative version,
+ provided, however, that PSF's License Agreement and PSF's notice of copyright,
+ i.e., "Copyright (c) 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010,
+ 2011, 2012, 2013, 2014 Python Software Foundation; All Rights Reserved" are
+ retained in Python alone or in any derivative version prepared by Licensee.
+ .
+ 3. In the event Licensee prepares a derivative work that is based on
+ or incorporates Python or any part thereof, and wants to make
+ the derivative work available to others as provided herein, then
+ Licensee hereby agrees to include in any such work a brief summary of
+ the changes made to Python.
+ .
+ 4. PSF is making Python available to Licensee on an "AS IS"
+ basis.  PSF MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR
+ IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PSF MAKES NO AND
+ DISCLAIMS ANY REPRESENTATION OR WARRANTY OF MERCHANTABILITY OR FITNESS
+ FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF PYTHON WILL NOT
+ INFRINGE ANY THIRD PARTY RIGHTS.
+ .
+ 5. PSF SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF PYTHON
+ FOR ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR LOSS AS
+ A RESULT OF MODIFYING, DISTRIBUTING, OR OTHERWISE USING PYTHON,
+ OR ANY DERIVATIVE THEREOF, EVEN IF ADVISED OF THE POSSIBILITY THEREOF.
+ .
+ 6. This License Agreement will automatically terminate upon a material
+ breach of its terms and conditions.
+ .
+ 7. Nothing in this License Agreement shall be deemed to create any
+ relationship of agency, partnership, or joint venture between PSF and
+ Licensee.  This License Agreement does not grant permission to use PSF
+ trademarks or trade name in a trademark sense to endorse or promote
+ products or services of Licensee, or any third party.
+ .
+ 8. By copying, installing or otherwise using Python, Licensee
+ agrees to be bound by the terms and conditions of this License
+ Agreement.
+```
+
+</details>
+
