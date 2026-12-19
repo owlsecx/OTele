@@ -44,8 +44,10 @@ OTele is an authorized motion-monitoring tool that watches a camera feed for mov
 
 ## 🚀 Usage
 
+Download the standalone `OTele` binary from [Releases](https://github.com/owlsecx/OTele/releases) (`v1.0.1`), make it executable, and run:
 
 ```bash
+chmod +x OTele
 ./OTele
 ./OTele --self-test
 ./OTele --help
