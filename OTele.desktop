@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OTele
+GenericName=Authorized Motion Monitor
+Comment=Authorized physical-security motion monitor with optional Telegram alerts (lab/local defaults)
+Exec=/usr/bin/OTele
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OCore;
+Keywords=OTele;owlsec;motion;telegram;notify;lab;
+StartupNotify=true
