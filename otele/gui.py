@@ -435,7 +435,8 @@ class VisionMonitorPro(tk.Tk):
         self.cfg["mp4"]       = self._mp4_var.get()
         self.cfg["motion"]    = self._motion_var.get()
         self.cfg["caption"]   = self._caption_var.get()
-        self.cfg.save()
+        if not self.cfg.save():
+            self.log("Settings not saved. Check cryptography, file permissions and the original key.", "warn")
 
     # ── Logging ───────────────────────────────────────────────────
     def log(self, msg: str, level: str = "info"):
@@ -748,7 +749,9 @@ class VisionMonitorPro(tk.Tk):
 
         def _save():
             self.cfg["proxy"] = proxy_e.get().strip()
-            self.cfg.save()
+            if not self.cfg.save():
+                messagebox.showwarning("Settings", "Settings not saved. Check the private key and file permissions.", parent=win)
+                return
             self.log("[+] Settings saved.", "ok")
             win.destroy()
 

@@ -78,3 +78,14 @@ This tool is part of the [OwlSec collection](https://github.com/owlsecx/owl-os#t
 ## ©️ License
 
 © 2026 Khaled.s.Haddad / Owlsec LLC — [GNU General Public License v3.0 only](LICENSE) (SPDX: `GPL-3.0-only`).
+
+## Local storage privacy
+
+Newly saved settings use an authenticated encrypted JSON envelope (Fernet).
+Install `cryptography` when running directly from source. Existing plaintext
+files remain readable and convert on their next save. Older releases cannot
+read the encrypted files. Keep a separate secure backup of
+`~/.local/share/owlsec-private/otele.key` before moving data or reinstalling.
+Losing this key prevents recovery. The key is local to your Linux account.
+Anyone with access to both the key and the file can read the contents.
+Filenames, older copies and separate exports are outside this protection.
