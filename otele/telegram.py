@@ -17,6 +17,9 @@ class TelegramClient:
     def _url(self, method: str) -> str:
         return self.BASE.format(token=self.token, method=method)
 
+    def _clean(self, e: Exception) -> str:
+        return str(e).replace(self.token, "***") if self.token else str(e)
+
     def validate(self) -> tuple[bool, str]:
         """Test token by calling getMe."""
         try:
@@ -32,7 +35,7 @@ class TelegramClient:
         except requests.exceptions.Timeout:
             return False, "Connection timed out"
         except Exception as e:
-            return False, str(e)
+            return False, self._clean(e)
 
     def send_message(self, text: str) -> bool:
         try:
@@ -70,7 +73,7 @@ class TelegramClient:
         except requests.exceptions.Timeout:
             return False, "Upload timed out (file too large?)"
         except Exception as e:
-            return False, str(e)
+            return False, self._clean(e)
 
     def send_photo(self, filepath: str, caption: str = "") -> bool:
         try:

@@ -4,7 +4,7 @@ from .deps import Path
 
 # ═══════════════════════════  CONSTANTS  ═══════════════════════════
 APP_NAME    = "Vision Monitor Pro"
-VERSION     = "v1.0"
+VERSION     = "v2.0.0"
 DEVELOPER   = "khaled.s.haddad"
 WEBSITE     = "owlsec.org"
 YEAR        = "2026"

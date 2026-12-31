@@ -4,7 +4,7 @@
 ║           OWL OS  —  OTele Authorized Motion Monitor                     ║
 ║           Developer : khaled.s.haddad                        ║
 ║           Website   : owlsec.org                             ║
-║           Version   : v1.0                                   ║
+║           Version   : v2.0.0                                 ║
 ║           License   : Authorized Use Only                    ║
 ╚══════════════════════════════════════════════════════════════╝
 ⚠  FOR AUTHORIZED SECURITY TESTING AND EDUCATIONAL USE ONLY.

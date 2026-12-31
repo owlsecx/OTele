@@ -639,17 +639,17 @@ class VisionMonitorPro(tk.Tk):
                                 running_flag=lambda: self.is_running,
                                 use_mp4=use_mp4,
                                 motion_only=use_motion)
-        blank = False
 
-        if path is None and use_motion:
+        if path is None and use_motion and not recorder.problem:
             self.log("[~] No motion detected — skipping.", "dim")
             self._add_event("⊘ SKIPPED", "No motion detected", tag="warn")
             return
 
         if path is None:
-            self.log("[~] Camera unavailable — sending blank video.", "warn")
-            path  = recorder.blank(duration)
-            blank = True
+            self.fail_count += 1
+            self.log(f"[-] No recording: {recorder.problem}. Nothing was sent.", "fail")
+            self._add_event("✘ CAMERA", recorder.problem, tag="fail")
+            return
 
         size_bytes = 0
         try:
@@ -669,7 +669,6 @@ class VisionMonitorPro(tk.Tk):
                 f"Host: <code>{platform.node()}</code>\n"
                 f"Time: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n"
                 f"Cam: {cam}  |  Size: {size_kb} KB"
-                + ("  |  <i>BLANK</i>" if blank else "")
             )
 
         self.log(f"[~] Uploading {fname} ({size_kb} KB)...", "info")
@@ -680,11 +679,10 @@ class VisionMonitorPro(tk.Tk):
 
         if ok:
             self.video_count += 1
-            label = "BLANK" if blank else "CAMERA"
             self.log(f"[+] Sent  #{self.video_count}  {fname}  {size_kb} KB",
                      "ok")
             self._add_event("✔ SENT",
-                            f"{'[BLANK] ' if blank else ''}{fname}  #{self.video_count}",
+                            f"{fname}  #{self.video_count}",
                             size_kb=size_kb, tag="ok")
         else:
             self.fail_count += 1

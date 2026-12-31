@@ -1,6 +1,6 @@
 
 
-from .deps import Optional, Path, cv2, np, os, subprocess, tempfile, time
+from .deps import Optional, Path, cv2, os, subprocess, tempfile, time
 
 # ═══════════════════════════════════════════════════════════════════
 
@@ -11,6 +11,7 @@ class VideoRecorder:
 
     def __init__(self, cam_index: int = 0):
         self.cam_index = cam_index
+        self.problem = ""        # why capture() returned no film; "" = nothing moved
 
     # ── Capture raw frames ──────────────────────────────────────────
     def capture(self, duration: int, running_flag,
@@ -20,8 +21,10 @@ class VideoRecorder:
         Record `duration` seconds.
         Returns path to video file or None.
         """
+        self.problem = ""
         cap = cv2.VideoCapture(self.cam_index)
         if not cap.isOpened():
+            self.problem = f"camera {self.cam_index} cannot be opened"
             return None
 
         w   = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))  or 640
@@ -41,6 +44,7 @@ class VideoRecorder:
             cap.release()
             try: os.remove(path)
             except: pass
+            self.problem = "the video file cannot be written"
             return None
 
         start     = time.time()
@@ -72,6 +76,7 @@ class VideoRecorder:
         if frames == 0:
             try: os.remove(path)
             except: pass
+            self.problem = f"camera {self.cam_index} gives no picture"
             return None
 
         if motion_only and not motion_detected:
@@ -81,16 +86,18 @@ class VideoRecorder:
 
         if use_mp4:
             mp4_path = path.replace(".avi", ".mp4")
-            converted = self._to_mp4(path, mp4_path)
-            try: os.remove(path)
+            if self._to_mp4(path, mp4_path):
+                try: os.remove(path)
+                except: pass
+                return mp4_path
+            try: os.remove(mp4_path)             # no ffmpeg or it failed: send the AVI as it is
             except: pass
-            return mp4_path if converted else None
 
         return path
 
     @staticmethod
     def _to_mp4(src: str, dst: str) -> bool:
-        """Convert AVI → MP4 via ffmpeg if available, else rename."""
+        """Convert AVI → MP4 via ffmpeg; False if that is not possible."""
         try:
             result = subprocess.run(
                 ["ffmpeg", "-y", "-i", src,
@@ -99,29 +106,8 @@ class VideoRecorder:
                 capture_output=True, timeout=120
             )
             return result.returncode == 0 and Path(dst).stat().st_size > 0
-        except (FileNotFoundError, subprocess.TimeoutExpired):
-            # ffmpeg not available — keep avi, just copy path
-            try:
-                import shutil
-                shutil.copy2(src, dst)
-                return True
-            except Exception:
-                return False
-
-    @staticmethod
-    def blank(duration: int) -> str:
-        """Generate silent black-frame video as fallback."""
-        w, h, fps = 640, 480, 20
-        frame   = np.zeros((h, w, 3), dtype=np.uint8)
-        fourcc  = cv2.VideoWriter_fourcc(*"XVID")
-        tmp     = tempfile.NamedTemporaryFile(suffix=".avi", delete=False)
-        path    = tmp.name
-        tmp.close()
-        out = cv2.VideoWriter(path, fourcc, float(fps), (w, h))
-        for _ in range(fps * duration):
-            out.write(frame)
-        out.release()
-        return path
+        except (OSError, subprocess.TimeoutExpired):
+            return False
 
     @staticmethod
     def snapshot(cam_index: int = 0) -> Optional[str]:
