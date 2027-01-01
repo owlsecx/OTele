@@ -1,3 +1,4 @@
+from __future__ import annotations
 
 
 from .deps import Optional, Path, cv2, datetime, deque, filedialog, messagebox, os, platform, scrolledtext, sys, threading, time, tk, ttk
